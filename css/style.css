@@ -1,0 +1,120 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4505d0, #aa05b9);
+  padding: 10px;
+}
+
+.to-doApp {
+  width: 100%;
+  max-width: 540px;
+  background-color: white;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.to-doApp_title {
+  color: #002765;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.to-doApp_img {
+  width: 30px;
+  margin-left: 10px;
+}
+
+.to-doApp_row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.to-doApp_row_input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+}
+
+.to-doApp_row_button {
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background-color: #f78c08;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+}
+
+.to-doApp_list_item {
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 8px 12px 50px;
+  cursor: pointer;
+  position: relative;
+  transition: all 1s ease;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.to-doApp_list_item::before {
+  content: "";
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(/img/unchecked.png);
+  background-size: cover;
+  background-position: center;
+  top: 8px;
+  left: 15px;
+}
+
+.checked {
+  color: #555;
+}
+.checked p {
+  text-decoration: line-through;
+}
+
+.checked::before {
+  background-image: url(/img/checked.png);
+  background-color: #f78c08;
+  border-radius: 50%;
+  border: solid 1px black;
+}
+
+.to-doApp_list_button {
+  transform: rotate(45deg);
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  width: 30px;
+  height: 30px;
+  transition: background-color 0.3s ease;
+  border-radius: 50%;
+  color: rgba(0, 0, 0, 0.525);
+}
+
+.to-doApp_list_button:hover {
+  background-color: rgba(7, 7, 7, 0.045);
+}/*# sourceMappingURL=style.css.map */
